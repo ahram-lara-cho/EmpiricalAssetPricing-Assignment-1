@@ -1,0 +1,7 @@
+,7-Factor (with CAT),6-Factor (no CAT)
+GRS F-statistic,1.4396,1.5502
+p-value,0.1487,0.1042
+Avg |alpha| (% /mo),0.2446,0.2631
+T (months),72.0,72.0
+N (portfolios),25.0,25.0
+K (factors),7.0,6.0
